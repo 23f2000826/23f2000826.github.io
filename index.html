@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — 23f2000826</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 4rem 1.5rem; }
+    header { text-align: center; margin-bottom: 3rem; }
+    .avatar {
+      width: 110px; height: 110px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #818cf8);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.4rem; font-weight: 700; color: #0f172a;
+      margin: 0 auto 1.2rem;
+    }
+    h1 { font-size: 2.2rem; margin-bottom: .3rem; }
+    .role { color: var(--accent); font-weight: 600; }
+    .contact { color: var(--muted); margin-top: .6rem; }
+    .contact a { color: var(--accent); text-decoration: none; }
+    section {
+      background: var(--card); border-radius: 14px;
+      padding: 1.8rem; margin-bottom: 1.5rem;
+      border: 1px solid #334155;
+    }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; color: var(--accent); }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .proj { background: #0f172a; border-radius: 10px; padding: 1.2rem; border: 1px solid #334155; }
+    .proj h3 { font-size: 1.05rem; margin-bottom: .4rem; }
+    .proj p { color: var(--muted); font-size: .92rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .skill {
+      background: #0f172a; border: 1px solid #334155;
+      padding: .35rem .9rem; border-radius: 999px; font-size: .88rem;
+    }
+    footer { text-align: center; color: var(--muted); margin-top: 2rem; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">DS</div>
+      <h1>23f2000826</h1>
+      <p class="role">Data Science Student · IIT Madras</p>
+      <p class="contact">
+        Email: <!--email_off-->23f2000826@ds.study.iitm.ac.in<!--/email_off-->
+      </p>
+    </header>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        I'm a learner in the IIT Madras BS in Data Science &amp; Applications program,
+        exploring data analysis, machine learning, and building practical tools on the web.
+        This page is hosted on GitHub Pages.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="proj">
+          <h3>Data Analysis Toolkit</h3>
+          <p>Python notebooks for cleaning, exploring, and visualizing real-world datasets.</p>
+        </div>
+        <div class="proj">
+          <h3>LLM Pipelines</h3>
+          <p>Command-line workflows that combine APIs with large language models.</p>
+        </div>
+        <div class="proj">
+          <h3>This Portfolio</h3>
+          <p>A static site published with GitHub Pages and served through CloudFlare.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">Python</span>
+        <span class="skill">SQL</span>
+        <span class="skill">Statistics</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">HTML &amp; CSS</span>
+        <span class="skill">Bash</span>
+        <span class="skill">Git</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Contact: <!--email_off-->23f2000826@ds.study.iitm.ac.in<!--/email_off--></p>
+    </footer>
+  </div>
+</body>
+</html>
